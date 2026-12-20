@@ -1,11 +1,5 @@
 # Cook Without Shopping
 
-Project for the course Recommender Systems, winter semester 2026/27, University of Regensburg (Prof. Bernd Ludwig).
-
-Dasu Sai Santosh, Dilip Reddy, Manohar
-
-## The idea
-
 We often have food at home and still don't know what to cook. Most recipe websites start with a dish and then send
 you shopping. We start with the kitchen. You enter what you have, and the app suggests dishes you can cook now or with
 one or two extra things. Whatever is missing goes on a shopping list.
@@ -14,7 +8,7 @@ The recipes come from the All Recipes data set of the course.
 
 ## How to run it
 
-You need Python 3.12 or newer. We tested it with 3.14, the version on the university server.
+You need Python 3.12 or newer. We tested it with 3.14.
 
 bash
 
@@ -133,7 +127,7 @@ Guest accounts are deleted at sign out.
 | `templates/`,`static/`                                       | User interface                                 |
 | `test_api.py`                                                  | Tests                                          |
 
-Our design is in [Figma](https://www.figma.com/design/Gk2W3pClA0GYK2JujU4Ufk).
+Our design is in Figma.
 
 ## Known problems
 
