@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Local application data (the server keeps it in RECSYS_DATA_DIR)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# The big All Recipes files: too large for GitHub, not needed by the website
+*.csv
+!evaluation/results.csv
+*.zip
